@@ -1,0 +1,62 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+    background-color: rgb(213, 213, 213);
+}
+@font-face {
+    font-family: 'digital-7';
+    src: url('digital-7.woff') format('woff')
+}
+.romot{
+    display: flex;
+    flex-direction: column;
+
+    height: 90vh;
+    width: 25%;
+    margin: 3rem;
+    padding: 1.5rem;
+    border-radius: 15px;
+    background-color: white;
+}
+.shasha{
+    width: 99%;
+    height: 22vh;
+    border-radius: 10px;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+}
+.number{
+    background-color: black;
+    color: white;
+    font-size: 5rem;
+    font-family: 'digital-7' , monospace;
+}
+.control{
+    width: 75%;
+    background-color: whitesmoke;
+    height: 35vh;
+    border-radius: 60%;
+margin: auto;
+align-items: center;
+display: flex;
+flex-direction: column;
+justify-content: space-around;
+text-align: center;
+
+}
+
+@media (max-width:767px){
+    .romot{
+        width: 90%;
+        height: 93vh;
+        margin: 2rem;
+        padding: 1rem;
+        margin-left: 1rem;
+        background-color: white;
+    }
+}
